@@ -8,6 +8,36 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-08
+
+### Python
+
+* 【2026-12-08】[jaredpalmer / kev](https://github.com/jaredpalmer/kev) - Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own
+### Jupyter-notebook
+
+* 【2026-12-08】[NVlabs / sionna](https://github.com/NVlabs/sionna) - Sionna: An Open-Source Library for Research on Communication Systems
+* 【2026-12-08】[microsoft / edgeai-for-beginners](https://github.com/microsoft/edgeai-for-beginners) - This course is designed to guide beginners through the exciting world of Edge AI, covering fundamental concepts, popular models, inference techniques, device-specific applications, model optimization, and the development of intelligent Edge AI agents.
+### Rust
+
+* 【2026-12-08】[flectar / mail](https://github.com/flectar/mail) - Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+* 【2026-12-08】[matthart1983 / netwatch](https://github.com/matthart1983/netwatch) - Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.
+### Java
+
+* 【2026-12-08】[Leviidev / Husk](https://github.com/Leviidev/Husk) - Run Android on iOS. Natively or Emulated.
+### C
+
+* 【2026-12-08】[effekseer / Effekseer](https://github.com/effekseer/Effekseer) - 
+### C++
+
+* 【2026-12-08】[phforner0 / Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) - Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
+### Html
+
+* 【2026-12-08】[ZWD11 / house-plan-designer](https://github.com/ZWD11/house-plan-designer) - 一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型
+* 【2026-12-08】[Vincentwei1021 / video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) - Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.
+### Css
+
+* 【2026-12-08】[Adapta-Projects / Adapta-Colorpack](https://github.com/Adapta-Projects/Adapta-Colorpack) - Modified version of Adapta Theme created by Adapta Project
+* 【2026-12-08】[jakubkozera / vsc-csharp-dev-tools](https://github.com/jakubkozera/vsc-csharp-dev-tools) - C# Dev Tools: A comprehensive VS Code extension that provides Solution Explorer functionality for .NET projects with file template support and code analysis features.
 ## 2026-12-07
 
 ### All language
@@ -1179,21 +1209,3 @@
 
 * 【2026-10-09】[facebook / rebalancer](https://github.com/facebook/rebalancer) - Rebalancer is a domain-specific language and tool for specifying and solving assignment problems (eg, putting balls in boxes with complex rules).
 * 【2026-10-09】[SethRobinson / Patchy](https://github.com/SethRobinson/Patchy) - Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.
-
-## 2026-10-08
-
-### Python
-
-* 【2026-10-08】[MDX-Tom / gpt-instruct](https://github.com/MDX-Tom/gpt-instruct) - A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。
-
-### Javascript
-
-* 【2026-10-08】[MiaAI-Lab / sparkDash](https://github.com/MiaAI-Lab/sparkDash) - sparkDash ⚡ — Multi-DGX Spark Monitoring Dashboard
-
-### C++
-
-* 【2026-10-08】[Confetti3 / SF4-Ember-Netplay](https://github.com/Confetti3/SF4-Ember-Netplay) - Private rollback rooms and a controller-first overlay for Ultra Street Fighter IV. An unofficial experimental port of Anthony Danducci's sf4e.
-
-### C#
-
-* 【2026-10-08】[ggml-org / Llama-Windows](https://github.com/ggml-org/Llama-Windows) - Windows Llama App Companion
