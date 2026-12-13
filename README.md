@@ -8,6 +8,42 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-13
+
+### Python
+
+* 【2026-12-13】[Wan-Video / Wan2.2](https://github.com/Wan-Video/Wan2.2) - Wan: Open and Advanced Large-Scale Video Generative Models
+### Jupyter-notebook
+
+* 【2026-12-13】[bloc97 / Anime4K](https://github.com/bloc97/Anime4K) - A High-Quality Real Time Upscaler for Anime Video
+### Typescript
+
+* 【2026-12-13】[CNCKitchen / ScanRuler](https://github.com/CNCKitchen/ScanRuler) - 
+* 【2026-12-13】[DouyinFE / semi-design](https://github.com/DouyinFE/semi-design) - 🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click
+* 【2026-12-13】[AgnesAI-Labs / agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) - Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.
+* 【2026-12-13】[cabloy / cabloy](https://github.com/cabloy/cabloy) - Cabloy is a Node.js fullstack framework for AI-native vibe coding and spec-driven development, with agent-driven business automation through MCP.
+### Javascript
+
+* 【2026-12-13】[neomjs / neo](https://github.com/neomjs/neo) - Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Active Hybrid GraphRAG, DreamService, and self-healing loops.
+### Java
+
+* 【2026-12-13】[xwtk / hmg_nemesis](https://github.com/xwtk/hmg_nemesis) - Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with Gen5W head units.
+### Go
+
+* 【2026-12-13】[d2lang / d2](https://github.com/d2lang/d2) - D2 is a modern diagram scripting language that turns text to diagrams.
+### C++
+
+* 【2026-12-13】[freriadoc / Avalon](https://github.com/freriadoc/Avalon) - Fast llama.cpp fork for MoE models on one consumer GPU, experts in RAM: Qwen3.8-Flash-Next (98 t/s on an RX 7900 XT) and Qwen4-35B-A3B (151 t/s on an RX 7900 XT, 120 t/s on a 12 GB RTX 4070)
+### C#
+
+* 【2026-12-13】[Froststrap / Froststrap](https://github.com/Froststrap/Froststrap) - Cross-platform Roblox bootstrapper, focused on performance and customization.
+* 【2026-12-13】[HeyOkay / HaloBattery](https://github.com/HeyOkay/HaloBattery) - Battery levels for wireless devices in the Windows tray. C#/.NET NativeAOT with on-demand WinUI Settings.
+### Html
+
+* 【2026-12-13】[chen-006 / meow-ai-arena](https://github.com/chen-006/meow-ai-arena) - AI 算法对抗大赛
+### Shell
+
+* 【2026-12-13】[salvogiangri / UN1CA](https://github.com/salvogiangri/UN1CA) - Work-in-progress custom firmware for Samsung Galaxy devices.
 ## 2026-12-12
 
 ### All language
@@ -1269,14 +1305,3 @@
 ### C#
 
 * 【2026-10-14】[SplitScreen-Me / splitscreenme-nucleus](https://github.com/SplitScreen-Me/splitscreenme-nucleus) - Nucleus Co-op is an application that starts multiple instances of a game for split-screen multiplayer gaming!
-
-## 2026-10-13
-
-### Go
-
-* 【2026-10-13】[Bennettxai / FounderOS](https://github.com/Bennettxai/FounderOS) - An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
-* 【2026-10-13】[HEXUXIU / M365-Copilot2API](https://github.com/HEXUXIU/M365-Copilot2API) - Microsoft 365 Copilot → OpenAI / Anthropic 兼容 API 网关。
-
-### C
-
-* 【2026-10-13】[mbm110 / MSN-GUARD](https://github.com/mbm110/MSN-GUARD) - High-performance Rust-powered Android VPN — Full-device tunneling via SHARD (Custom Protocol), MASQUE/HTTP-3, WireGuard, WARP-on-WARP, Psiphon, and Tor.
