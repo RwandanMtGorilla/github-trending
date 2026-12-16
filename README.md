@@ -8,6 +8,39 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-16
+
+### All language
+
+* 【2026-12-16】[Zaneris / passenger](https://github.com/Zaneris/passenger) - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+### Typescript
+
+* 【2026-12-16】[sqfcyily / deva](https://github.com/sqfcyily/deva) - 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。
+### Javascript
+
+* 【2026-12-16】[jonobr1 / two.js](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web
+* 【2026-12-16】[mattdesl / gifenc](https://github.com/mattdesl/gifenc) - fast GIF encoding
+### Rust
+
+* 【2026-12-16】[ardia-browser / ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+### Java
+
+* 【2026-12-16】[xD3I / PZ_Optimization](https://github.com/xD3I/PZ_Optimization) - Project Zomboid Build 42 performance work: class overrides, harness, findings
+### Go
+
+* 【2026-12-16】[yreidev / workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel) - 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。
+### C#
+
+* 【2026-12-16】[Facepunch / sbox-mounts](https://github.com/Facepunch/sbox-mounts) - 
+### Html
+
+* 【2026-12-16】[deanpeters / Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
+### Shell
+
+* 【2026-12-16】[void-linux / void-packages](https://github.com/void-linux/void-packages) - The Void source packages collection
+### Css
+
+* 【2026-12-16】[jxl-community / jxl-community.github.io](https://github.com/jxl-community/jxl-community.github.io) - JPEG XL community website
 ## 2026-12-15
 
 ### All language
@@ -1310,26 +1343,3 @@
 ### Unknown
 
 * 【2026-10-17】[ai-for-developers / awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) - A curated list of AI-powered coding tools
-
-## 2026-10-16
-
-### All language
-
-* 【2026-10-16】[xerj-org / xerj](https://github.com/xerj-org/xerj) - XERJ is the new way for AI to search data. Its autoindex capability activates agents to know your data without the token waste of grep and sed. One command indexes code, docs, logs and PDFs for search, RAG, security audits and agent memory, using 40x fewer tokens than grep. Elasticsearch compatible, so existing clients just work.
-
-### Python
-
-* 【2026-10-16】[ahujasid / mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) - Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
-* 【2026-10-16】[ShawnPana / phone-harness](https://github.com/ShawnPana/phone-harness) - let your agent control your phone
-
-### C
-
-* 【2026-10-16】[KernelSU-Next / KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) - An advanced Kernel based root solution for Android
-
-### C++
-
-* 【2026-10-16】[Flare-Animate / Flare](https://github.com/Flare-Animate/Flare) - Flare - A Familiar, Open Source Animation Suite. Forked from OpenToonz.
-
-### C#
-
-* 【2026-10-16】[empira / PDFsharp](https://github.com/empira/PDFsharp) - PDFsharp and MigraDoc Foundation for .NET 6 and .NET Framework
