@@ -8,6 +8,47 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-18
+
+### Python
+
+* 【2026-12-18】[Wan-Video / Wan2.1](https://github.com/Wan-Video/Wan2.1) - Wan: Open and Advanced Large-Scale Video Generative Models
+### Jupyter-notebook
+
+* 【2026-12-18】[Azure-Samples / AnomalyDetector](https://github.com/Azure-Samples/AnomalyDetector) - Samples for the Anomaly Detection API documentation:
+* 【2026-12-18】[facebookexperimental / Robyn](https://github.com/facebookexperimental/Robyn) - Robyn is an experimental, AI/ML-powered and open sourced Marketing Mix Modeling (MMM) package from Meta Marketing Science. Our mission is to democratise modeling knowledge, inspire the industry through innovation, reduce human bias in the modeling process & build a strong open source marketing science community.
+* 【2026-12-18】[APSIMInitiative / ApsimX](https://github.com/APSIMInitiative/ApsimX) - ApsimX is the next generation of APSIM
+### Typescript
+
+* 【2026-12-18】[Leonxlnx / cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent.
+* 【2026-12-18】[sun168567 / cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) - 在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal
+* 【2026-12-18】[emilkowalski / sonner](https://github.com/emilkowalski/sonner) - An opinionated toast component for React.
+* 【2026-12-18】[ui-layouts / uilayouts](https://github.com/ui-layouts/uilayouts) - UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to build modern interfaces, faster.
+* 【2026-12-18】[truefoundry / trueforge](https://github.com/truefoundry/trueforge) - The open-source agent harness - the runtime layer that turns an LLM into a working agent.
+### Javascript
+
+* 【2026-12-18】[openai / community-plugins](https://github.com/openai/community-plugins) - 
+* 【2026-12-18】[soumatheusgomes / vibe-coding-toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) - A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.
+* 【2026-12-18】[jaisurya-dev-art / rigby2d](https://github.com/jaisurya-dev-art/rigby2d) - Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs
+* 【2026-12-18】[HiveForensics-AI / knolo-core](https://github.com/HiveForensics-AI/knolo-core) - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+### Rust
+
+* 【2026-12-18】[degenview / degenview](https://github.com/degenview/degenview) - Open-source TradingView alternative with Pine script support
+* 【2026-12-18】[storytold / pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
+* 【2026-12-18】[FortoGraphy / prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) - Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
+### C
+
+* 【2026-12-18】[wasm-micro-runtime / wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) - WebAssembly Micro Runtime (WAMR)
+* 【2026-12-18】[Revivedx / SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) - Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.
+### C++
+
+* 【2026-12-18】[LTSharpe / OblivionRemasteredPerformanceFix](https://github.com/LTSharpe/OblivionRemasteredPerformanceFix) - Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.
+### Shell
+
+* 【2026-12-18】[Installomator / Installomator](https://github.com/Installomator/Installomator) - Installation script to deploy standard software on Macs
+### Css
+
+* 【2026-12-18】[B00merang-Project / Windows-10-Dark](https://github.com/B00merang-Project/Windows-10-Dark) - Dark variant of Windows 10 theme
 ## 2026-12-16
 
 ### All language
@@ -1286,26 +1327,3 @@
 * 【2026-10-19】[piomin / claude-ai-spring-boot](https://github.com/piomin/claude-ai-spring-boot) - Claude Code template for Spring Boot and other staff (included in the tags)
 * 【2026-10-19】[togg53192-cmd / jailbreaks](https://github.com/togg53192-cmd/jailbreaks) - LIST OF ALL MY JAILBREAKS
 * 【2026-10-19】[wtsxDev / reverse-engineering](https://github.com/wtsxDev/reverse-engineering) - List of awesome reverse engineering resources
-
-## 2026-10-18
-
-### Python
-
-* 【2026-10-18】[ScrapeCreators / social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) - AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.
-
-### Go
-
-* 【2026-10-18】[ygelfand / echolocal](https://github.com/ygelfand/echolocal) - Turn an Amazon Echo Dot or Echo Show into a fully local Home Assistant voice satellite, media player, display and Bluetooth proxy. No Amazon, no cloud.
-
-### C
-
-* 【2026-10-18】[shardulvs / xnotes-android](https://github.com/shardulvs/xnotes-android) - A handwriting notes and sketching app for Android with stylus support
-
-### Html
-
-* 【2026-10-18】[55gms / 55GMS](https://github.com/55gms/55GMS) - Your gateway to unblocked games and websites using our fast web proxy!
-
-### Css
-
-* 【2026-10-18】[jerrykuku / luci-theme-argon](https://github.com/jerrykuku/luci-theme-argon) - Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or videos. It also supports automatic and manual switching between light and dark modes.
-* 【2026-10-18】[prakhar1989 / docker-curriculum](https://github.com/prakhar1989/docker-curriculum) - 🐬 A comprehensive tutorial on getting started with Docker!
