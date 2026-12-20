@@ -8,6 +8,40 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-20
+
+### All language
+
+* 【2026-12-20】[google / GNM](https://github.com/google/GNM) - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+* 【2026-12-20】[seemoo-lab / openhaystack](https://github.com/seemoo-lab/openhaystack) - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+### Python
+
+* 【2026-12-20】[openbq-org / OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents.
+* 【2026-12-20】[Anil-matcha / open-skydive](https://github.com/Anil-matcha/open-skydive) - Open-source voice-and-screen agent. Say it, your Mac does it.
+### Jupyter-notebook
+
+* 【2026-12-20】[GoogleCloudPlatform / devrel-demos](https://github.com/GoogleCloudPlatform/devrel-demos) - This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations team engages in.
+### Typescript
+
+* 【2026-12-20】[westpoint-io / mimik](https://github.com/westpoint-io/mimik) - 🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖
+* 【2026-12-20】[cynicalight / NeoRead](https://github.com/cynicalight/NeoRead) - Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading.
+### Javascript
+
+* 【2026-12-20】[helloyanis / age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) - Extension to bypass age verification on some websites
+### Go
+
+* 【2026-12-20】[krishnassh / gophertube](https://github.com/krishnassh/gophertube) - A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.
+* 【2026-12-20】[eugenioenko / ttt](https://github.com/eugenioenko/ttt) - TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.
+* 【2026-12-20】[chu0119 / Pojun](https://github.com/chu0119/Pojun) - AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版
+### C++
+
+* 【2026-12-20】[Inginnng / EditHere](https://github.com/Inginnng/EditHere) - EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。
+### C#
+
+* 【2026-12-20】[Fable2Recomp / Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) - A Fable 2 & 3 Remake
+### Css
+
+* 【2026-12-20】[AbdelStark / awesome-jepa](https://github.com/AbdelStark/awesome-jepa) - Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning
 ## 2026-12-19
 
 ### All language
@@ -1327,10 +1361,3 @@
 ### Css
 
 * 【2026-10-21】[EDMOK / blue-fish-archive](https://github.com/EDMOK/blue-fish-archive) - 蓝色大肥鱼档案馆
-
-## 2026-10-20
-
-### Javascript
-
-* 【2026-10-20】[YuJunZhiXue / dsh-purge](https://github.com/YuJunZhiXue/dsh-purge) - DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
-* 【2026-10-20】[flizzywine / dsh-tavern](https://github.com/flizzywine/dsh-tavern) - 基于DSH的Agent酒馆。类酒馆文字游戏Agent。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。
