@@ -3079,3 +3079,157 @@
 [2026-12-21 05:33:52] INFO -   Errors encountered: 0
 [2026-12-21 05:33:52] INFO -   Execution time: 59.32 seconds
 [2026-12-21 05:33:52] INFO - ============================================================
+[2026-12-22 06:40:39] INFO - ============================================================
+[2026-12-22 06:40:39] INFO - GitHub Trending Scraper - Job Started
+[2026-12-22 06:40:39] INFO - ============================================================
+[2026-12-22 06:40:39] INFO - ============================================================
+[2026-12-22 06:40:39] INFO - Archive Check - Started
+[2026-12-22 06:40:39] INFO - ============================================================
+[2026-12-22 06:40:39] INFO - [Archive] No months need to be archived
+[2026-12-22 06:40:39] INFO - [Cleanup] Removed 6 old entries (before 2026-10-23), kept 545
+[2026-12-22 06:40:39] INFO - ============================================================
+[2026-12-22 06:40:39] INFO - Archive Check - Completed
+[2026-12-22 06:40:39] INFO - ============================================================
+[2026-12-22 06:40:39] INFO - Loaded 52 archived files for deduplication
+[2026-12-22 06:40:39] INFO - [All language] Starting scrape
+[2026-12-22 06:40:39] DEBUG - Requesting: https://github.com/trending/
+[2026-12-22 06:40:41] INFO - HTTP 200 - https://github.com/trending/
+[2026-12-22 06:40:41] DEBUG - Parsed 17 items from HTML
+[2026-12-22 06:40:41] DEBUG - Requesting: https://github.com/trending/?spoken_language_code=zh
+[2026-12-22 06:40:42] INFO - HTTP 200 - https://github.com/trending/?spoken_language_code=zh
+[2026-12-22 06:40:42] DEBUG - Parsed 21 items from HTML
+[2026-12-22 06:40:42] INFO - [All language] Merged 38 unique items from both sources
+[2026-12-22 06:40:42] INFO - [All language] Added 1 new items to README.md
+[2026-12-22 06:40:44] INFO - [python] Starting scrape
+[2026-12-22 06:40:44] DEBUG - Requesting: https://github.com/trending/python
+[2026-12-22 06:40:45] INFO - HTTP 200 - https://github.com/trending/python
+[2026-12-22 06:40:45] DEBUG - Parsed 17 items from HTML
+[2026-12-22 06:40:45] DEBUG - Requesting: https://github.com/trending/python?spoken_language_code=zh
+[2026-12-22 06:40:46] INFO - HTTP 200 - https://github.com/trending/python?spoken_language_code=zh
+[2026-12-22 06:40:46] DEBUG - Parsed 17 items from HTML
+[2026-12-22 06:40:46] INFO - [python] Merged 34 unique items from both sources
+[2026-12-22 06:40:46] INFO - [python] Added 2 new items to README.md
+[2026-12-22 06:40:48] INFO - [jupyter-notebook] Starting scrape
+[2026-12-22 06:40:48] DEBUG - Requesting: https://github.com/trending/jupyter-notebook
+[2026-12-22 06:40:50] INFO - HTTP 200 - https://github.com/trending/jupyter-notebook
+[2026-12-22 06:40:50] DEBUG - Parsed 17 items from HTML
+[2026-12-22 06:40:50] DEBUG - Requesting: https://github.com/trending/jupyter-notebook?spoken_language_code=zh
+[2026-12-22 06:40:50] INFO - HTTP 200 - https://github.com/trending/jupyter-notebook?spoken_language_code=zh
+[2026-12-22 06:40:50] DEBUG - Parsed 2 items from HTML
+[2026-12-22 06:40:50] INFO - [jupyter-notebook] Merged 19 unique items from both sources
+[2026-12-22 06:40:50] INFO - [jupyter-notebook] No new distinct results (all duplicates)
+[2026-12-22 06:40:52] INFO - [typescript] Starting scrape
+[2026-12-22 06:40:52] DEBUG - Requesting: https://github.com/trending/typescript
+[2026-12-22 06:40:54] INFO - HTTP 200 - https://github.com/trending/typescript
+[2026-12-22 06:40:54] DEBUG - Parsed 19 items from HTML
+[2026-12-22 06:40:54] DEBUG - Requesting: https://github.com/trending/typescript?spoken_language_code=zh
+[2026-12-22 06:40:54] INFO - HTTP 200 - https://github.com/trending/typescript?spoken_language_code=zh
+[2026-12-22 06:40:54] DEBUG - Parsed 5 items from HTML
+[2026-12-22 06:40:54] INFO - [typescript] Merged 24 unique items from both sources
+[2026-12-22 06:40:54] INFO - [typescript] Added 4 new items to README.md
+[2026-12-22 06:40:56] INFO - [javascript] Starting scrape
+[2026-12-22 06:40:56] DEBUG - Requesting: https://github.com/trending/javascript
+[2026-12-22 06:40:57] INFO - HTTP 200 - https://github.com/trending/javascript
+[2026-12-22 06:40:57] DEBUG - Parsed 7 items from HTML
+[2026-12-22 06:40:57] DEBUG - Requesting: https://github.com/trending/javascript?spoken_language_code=zh
+[2026-12-22 06:40:58] INFO - HTTP 200 - https://github.com/trending/javascript?spoken_language_code=zh
+[2026-12-22 06:40:58] DEBUG - Parsed 10 items from HTML
+[2026-12-22 06:40:58] INFO - [javascript] Merged 17 unique items from both sources
+[2026-12-22 06:40:58] INFO - [javascript] Added 1 new items to README.md
+[2026-12-22 06:41:00] INFO - [rust] Starting scrape
+[2026-12-22 06:41:00] DEBUG - Requesting: https://github.com/trending/rust
+[2026-12-22 06:41:01] INFO - HTTP 200 - https://github.com/trending/rust
+[2026-12-22 06:41:01] DEBUG - Parsed 12 items from HTML
+[2026-12-22 06:41:01] DEBUG - Requesting: https://github.com/trending/rust?spoken_language_code=zh
+[2026-12-22 06:41:02] INFO - HTTP 200 - https://github.com/trending/rust?spoken_language_code=zh
+[2026-12-22 06:41:02] DEBUG - Parsed 0 items from HTML
+[2026-12-22 06:41:02] INFO - [rust] Merged 12 unique items from both sources
+[2026-12-22 06:41:02] INFO - [rust] Added 3 new items to README.md
+[2026-12-22 06:41:04] INFO - [java] Starting scrape
+[2026-12-22 06:41:04] DEBUG - Requesting: https://github.com/trending/java
+[2026-12-22 06:41:05] INFO - HTTP 200 - https://github.com/trending/java
+[2026-12-22 06:41:05] DEBUG - Parsed 18 items from HTML
+[2026-12-22 06:41:05] DEBUG - Requesting: https://github.com/trending/java?spoken_language_code=zh
+[2026-12-22 06:41:06] INFO - HTTP 200 - https://github.com/trending/java?spoken_language_code=zh
+[2026-12-22 06:41:06] DEBUG - Parsed 4 items from HTML
+[2026-12-22 06:41:06] INFO - [java] Merged 22 unique items from both sources
+[2026-12-22 06:41:06] INFO - [java] Added 2 new items to README.md
+[2026-12-22 06:41:08] INFO - [go] Starting scrape
+[2026-12-22 06:41:08] DEBUG - Requesting: https://github.com/trending/go
+[2026-12-22 06:41:09] INFO - HTTP 200 - https://github.com/trending/go
+[2026-12-22 06:41:09] DEBUG - Parsed 15 items from HTML
+[2026-12-22 06:41:09] DEBUG - Requesting: https://github.com/trending/go?spoken_language_code=zh
+[2026-12-22 06:41:10] INFO - HTTP 200 - https://github.com/trending/go?spoken_language_code=zh
+[2026-12-22 06:41:10] DEBUG - Parsed 4 items from HTML
+[2026-12-22 06:41:10] INFO - [go] Merged 19 unique items from both sources
+[2026-12-22 06:41:10] INFO - [go] No new distinct results (all duplicates)
+[2026-12-22 06:41:12] INFO - [c] Starting scrape
+[2026-12-22 06:41:12] DEBUG - Requesting: https://github.com/trending/c
+[2026-12-22 06:41:13] INFO - HTTP 200 - https://github.com/trending/c
+[2026-12-22 06:41:13] DEBUG - Parsed 11 items from HTML
+[2026-12-22 06:41:13] DEBUG - Requesting: https://github.com/trending/c?spoken_language_code=zh
+[2026-12-22 06:41:13] INFO - HTTP 200 - https://github.com/trending/c?spoken_language_code=zh
+[2026-12-22 06:41:13] DEBUG - Parsed 3 items from HTML
+[2026-12-22 06:41:13] INFO - [c] Merged 14 unique items from both sources
+[2026-12-22 06:41:13] INFO - [c] Added 1 new items to README.md
+[2026-12-22 06:41:15] INFO - [c++] Starting scrape
+[2026-12-22 06:41:15] DEBUG - Requesting: https://github.com/trending/c%2B%2B
+[2026-12-22 06:41:16] INFO - HTTP 200 - https://github.com/trending/c%2B%2B
+[2026-12-22 06:41:16] DEBUG - Parsed 12 items from HTML
+[2026-12-22 06:41:16] DEBUG - Requesting: https://github.com/trending/c%2B%2B?spoken_language_code=zh
+[2026-12-22 06:41:17] INFO - HTTP 200 - https://github.com/trending/c%2B%2B?spoken_language_code=zh
+[2026-12-22 06:41:17] DEBUG - Parsed 6 items from HTML
+[2026-12-22 06:41:17] INFO - [c++] Merged 18 unique items from both sources
+[2026-12-22 06:41:17] INFO - [c++] Added 1 new items to README.md
+[2026-12-22 06:41:19] INFO - [c#] Starting scrape
+[2026-12-22 06:41:19] DEBUG - Requesting: https://github.com/trending/c%23
+[2026-12-22 06:41:20] INFO - HTTP 200 - https://github.com/trending/c%23
+[2026-12-22 06:41:20] DEBUG - Parsed 17 items from HTML
+[2026-12-22 06:41:20] DEBUG - Requesting: https://github.com/trending/c%23?spoken_language_code=zh
+[2026-12-22 06:41:21] INFO - HTTP 200 - https://github.com/trending/c%23?spoken_language_code=zh
+[2026-12-22 06:41:21] DEBUG - Parsed 4 items from HTML
+[2026-12-22 06:41:21] INFO - [c#] Merged 21 unique items from both sources
+[2026-12-22 06:41:21] INFO - [c#] Added 1 new items to README.md
+[2026-12-22 06:41:23] INFO - [html] Starting scrape
+[2026-12-22 06:41:23] DEBUG - Requesting: https://github.com/trending/html
+[2026-12-22 06:41:24] INFO - HTTP 200 - https://github.com/trending/html
+[2026-12-22 06:41:24] DEBUG - Parsed 6 items from HTML
+[2026-12-22 06:41:24] DEBUG - Requesting: https://github.com/trending/html?spoken_language_code=zh
+[2026-12-22 06:41:24] INFO - HTTP 200 - https://github.com/trending/html?spoken_language_code=zh
+[2026-12-22 06:41:24] DEBUG - Parsed 1 items from HTML
+[2026-12-22 06:41:24] INFO - [html] Merged 7 unique items from both sources
+[2026-12-22 06:41:24] INFO - [html] Added 1 new items to README.md
+[2026-12-22 06:41:26] INFO - [shell] Starting scrape
+[2026-12-22 06:41:26] DEBUG - Requesting: https://github.com/trending/shell
+[2026-12-22 06:41:27] INFO - HTTP 200 - https://github.com/trending/shell
+[2026-12-22 06:41:27] DEBUG - Parsed 16 items from HTML
+[2026-12-22 06:41:27] DEBUG - Requesting: https://github.com/trending/shell?spoken_language_code=zh
+[2026-12-22 06:41:28] INFO - HTTP 200 - https://github.com/trending/shell?spoken_language_code=zh
+[2026-12-22 06:41:28] DEBUG - Parsed 0 items from HTML
+[2026-12-22 06:41:28] INFO - [shell] Merged 16 unique items from both sources
+[2026-12-22 06:41:28] INFO - [shell] Added 1 new items to README.md
+[2026-12-22 06:41:30] INFO - [css] Starting scrape
+[2026-12-22 06:41:30] DEBUG - Requesting: https://github.com/trending/css
+[2026-12-22 06:41:31] INFO - HTTP 200 - https://github.com/trending/css
+[2026-12-22 06:41:31] DEBUG - Parsed 5 items from HTML
+[2026-12-22 06:41:31] DEBUG - Requesting: https://github.com/trending/css?spoken_language_code=zh
+[2026-12-22 06:41:31] INFO - HTTP 200 - https://github.com/trending/css?spoken_language_code=zh
+[2026-12-22 06:41:31] DEBUG - Parsed 0 items from HTML
+[2026-12-22 06:41:31] INFO - [css] Merged 5 unique items from both sources
+[2026-12-22 06:41:31] INFO - [css] No new distinct results (all duplicates)
+[2026-12-22 06:41:33] INFO - [unknown] Starting scrape
+[2026-12-22 06:41:33] DEBUG - Requesting: https://github.com/trending/unknown
+[2026-12-22 06:41:34] INFO - HTTP 200 - https://github.com/trending/unknown
+[2026-12-22 06:41:34] DEBUG - Parsed 9 items from HTML
+[2026-12-22 06:41:34] DEBUG - Requesting: https://github.com/trending/unknown?spoken_language_code=zh
+[2026-12-22 06:41:36] INFO - HTTP 200 - https://github.com/trending/unknown?spoken_language_code=zh
+[2026-12-22 06:41:36] DEBUG - Parsed 9 items from HTML
+[2026-12-22 06:41:36] INFO - [unknown] Merged 17 unique items from both sources
+[2026-12-22 06:41:36] INFO - [unknown] Added 1 new items to README.md
+[2026-12-22 06:41:38] INFO - ============================================================
+[2026-12-22 06:41:38] INFO - Job Summary:
+[2026-12-22 06:41:38] INFO -   Languages processed: 15
+[2026-12-22 06:41:38] INFO -   Total items scraped: 283
+[2026-12-22 06:41:38] INFO -   Errors encountered: 0
+[2026-12-22 06:41:38] INFO -   Execution time: 58.48 seconds
+[2026-12-22 06:41:38] INFO - ============================================================
