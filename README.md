@@ -8,6 +8,38 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-27
+
+### Python
+
+* 【2026-12-27】[mattprusak / autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
+* 【2026-12-27】[googlecolab / colab-mcp](https://github.com/googlecolab/colab-mcp) - An MCP server for interacting with Google Colab
+* 【2026-12-27】[yushui2022 / Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+* 【2026-12-27】[gptme / gptme](https://github.com/gptme/gptme) - Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
+### Typescript
+
+* 【2026-12-27】[reactive-resume / reactive-resume](https://github.com/reactive-resume/reactive-resume) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
+### Javascript
+
+* 【2026-12-27】[MyLuxy / overdrive](https://github.com/MyLuxy/overdrive) - Overdrive, a PS5 homebrew game store with 3,000+ games.
+### Rust
+
+* 【2026-12-27】[storytold / lightcraft](https://github.com/storytold/lightcraft) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust
+### C
+
+* 【2026-12-27】[drakmor / nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server
+* 【2026-12-27】[mamcjr / BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) - Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included
+* 【2026-12-27】[smartdns / smartdns](https://github.com/smartdns/smartdns) - A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。
+### C++
+
+* 【2026-12-27】[ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.
+* 【2026-12-27】[EstebanPdN / twilight-princess-3d](https://github.com/EstebanPdN/twilight-princess-3d) - Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.
+### Shell
+
+* 【2026-12-27】[yetone / alma-releases](https://github.com/yetone/alma-releases) - 
+### Css
+
+* 【2026-12-27】[ATSDopi / TheStudentRepo](https://github.com/ATSDopi/TheStudentRepo) - 🎓 The ultimate student resource list — every student discount, credit, freebie and free tool, sorted by category and country, with the verification method for each offer.
 ## 2026-12-26
 
 ### All language
@@ -1431,29 +1463,3 @@
 ### Unknown
 
 * 【2026-10-28】[helloianneo / ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) - 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill
-
-## 2026-10-27
-
-### All language
-
-* 【2026-10-27】[nightly-labs / openbot](https://github.com/nightly-labs/openbot) - A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
-
-### Python
-
-* 【2026-10-27】[eugeniughelbur / obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) - Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.
-* 【2026-10-27】[higgsfield-ai / skills](https://github.com/higgsfield-ai/skills)
-* 【2026-10-27】[homeassistant-ai / ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - The Unofficial and Awesome Home Assistant MCP Server
-* 【2026-10-27】[HarnessRouter / harnessrouter](https://github.com/HarnessRouter/harnessrouter) - HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.
-* 【2026-10-27】[lgc-NB2Dev / nonebot-plugin-bawiki](https://github.com/lgc-NB2Dev/nonebot-plugin-bawiki) - A nonebot2 plugin for Blue Archive.
-
-### C
-
-* 【2026-10-27】[fifthBro / mh2p-cluster](https://github.com/fifthBro/mh2p-cluster) - Bridge Android Auto and CarPlay navigation from Porsche PCM5 / MH2P to instrument cluster displays.
-
-### C#
-
-* 【2026-10-27】[patchzyy / Wiicompiled](https://github.com/patchzyy/Wiicompiled) - Wiicompiled
-
-### Unknown
-
-* 【2026-10-27】[typesafe-ai / skills](https://github.com/typesafe-ai/skills) - Agent skills for building with TypeSafe's System One API
