@@ -8,6 +8,44 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-29
+
+### Jupyter-notebook
+
+* 【2026-12-29】[PyPortfolio / PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) - Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity
+### Typescript
+
+* 【2026-12-29】[Companion-Inc / feynman](https://github.com/Companion-Inc/feynman) - The open source AI research agent.
+* 【2026-12-29】[Hacker-Valley-Media / Interceptor](https://github.com/Hacker-Valley-Media/Interceptor) - Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.
+* 【2026-12-29】[rahilp / second-brain-cloudflare](https://github.com/rahilp/second-brain-cloudflare) - One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.
+* 【2026-12-29】[supermosh / supermosh.github.io](https://github.com/supermosh/supermosh.github.io) - Datamosh in the browser
+* 【2026-12-29】[Duskriver / dsh-opencode-go](https://github.com/Duskriver/dsh-opencode-go) - opencode-go订阅用户最佳DSH插件
+### Javascript
+
+* 【2026-12-29】[DaxPerera / after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) - MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.
+* 【2026-12-29】[pmndrs / postprocessing](https://github.com/pmndrs/postprocessing) - A post processing library for three.js.
+### Rust
+
+* 【2026-12-29】[crmne / zapfast](https://github.com/crmne/zapfast) - ZapFast: a fast, native WhatsApp client in Rust and egui
+* 【2026-12-29】[UCSLabs / mailcraft](https://github.com/UCSLabs/mailcraft) - MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta.
+* 【2026-12-29】[ZIDAN44 / mailcraft](https://github.com/ZIDAN44/mailcraft) - MailCraft: a free, open-source email client that works like Outlook. Local-first, clean-room, in pure Rust, for Windows, macOS, Linux and the browser.
+* 【2026-12-29】[nilres / OpenECraft](https://github.com/nilres/OpenECraft) - Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web
+* 【2026-12-29】[LootJunkieAzza / NVForever](https://github.com/LootJunkieAzza/NVForever) - NVForever Rebuilt New Vegas Game Engine in Rust
+### Go
+
+* 【2026-12-29】[2hjaito / davish](https://github.com/2hjaito/davish) - Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
+* 【2026-12-29】[zts212653 / clowder-ai](https://github.com/zts212653/clowder-ai) - Build AI teams, not just agents. Hard rails, soft power, shared mission.
+### C++
+
+* 【2026-12-29】[XRPLF / xrpld](https://github.com/XRPLF/xrpld) - Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++
+* 【2026-12-29】[Sq00ky / Supra-iDrive6-Android-Auto](https://github.com/Sq00ky/Supra-iDrive6-Android-Auto) - This repo contains code to run natively on BMWs iDrive6 and the J29 Toyota Supra.
+### Html
+
+* 【2026-12-29】[hades217 / awesome-ai](https://github.com/hades217/awesome-ai) - A curated list of artificial intelligence resources (Courses, Tools, App, Open Source Project)
+* 【2026-12-29】[cdyforever / how-to-live-better](https://github.com/cdyforever/how-to-live-better) - 《高性价比人生指南》全书 528 条的在线单页阅读版：手机可读、可搜索、零依赖、支持离线
+### Shell
+
+* 【2026-12-29】[nzp-team / nzportable](https://github.com/nzp-team/nzportable) - Call of Duty: Zombies demake, powered by various Quake sourceports. https://docs.nzp.gay/
 ## 2026-12-28
 
 ### All language
@@ -1473,17 +1511,3 @@
 
 * 【2026-10-30】[lestercorderomurillo / macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) - MacOS Tahoe Liquid Glass Theme for KDE Plasma 6.7/6.8+
 * 【2026-10-30】[OpsiMate / documentation](https://github.com/OpsiMate/documentation) - OpsiMate
-
-## 2026-10-29
-
-### All language
-
-* 【2026-10-29】[xiaolai / the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching) - One has no future if one couldn't teach themself.
-
-### Python
-
-* 【2026-10-29】[shitagaki-lab / see-through](https://github.com/shitagaki-lab/see-through) - "Single-image Layer Decomposition for Anime Characters" (SIGGRAPH 2026 Conference Paper)
-
-### C++
-
-* 【2026-10-29】[meta / rocksdb](https://github.com/meta/rocksdb) - A library that provides an embeddable, persistent key-value store for fast storage.
