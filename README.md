@@ -8,6 +8,37 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2026-12-30
+
+### All language
+
+* 【2026-12-30】[shinyobjectz / raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+### Python
+
+* 【2026-12-30】[MatthewPDingle / GTOpen](https://github.com/MatthewPDingle/GTOpen) - GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI.
+### Typescript
+
+* 【2026-12-30】[codeforreal1 / compressO](https://github.com/codeforreal1/compressO) - Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux.
+### Javascript
+
+* 【2026-12-30】[kingcharleslzy-ai / dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) - dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+### Rust
+
+* 【2026-12-30】[physicsdolphin / nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) - UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+* 【2026-12-30】[herdrdev / herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app
+### Java
+
+* 【2026-12-30】[DIGI-UW / OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) - OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.
+### Go
+
+* 【2026-12-30】[t8y2 / motty](https://github.com/t8y2/motty) - SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
+### C
+
+* 【2026-12-30】[EchoStretch / ps5-app-dumper](https://github.com/EchoStretch/ps5-app-dumper) - 
+* 【2026-12-30】[vladelaina / BongoCat](https://github.com/vladelaina/BongoCat) - 🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk
+### C#
+
+* 【2026-12-30】[FPNDev / wpods](https://github.com/FPNDev/wpods) - A free, open-source app that brings your AirPods' features to Windows 10 and 11.
 ## 2026-12-29
 
 ### Jupyter-notebook
@@ -1494,20 +1525,3 @@
 ### Html
 
 * 【2026-10-31】[zeabur / zeabur](https://github.com/zeabur/zeabur) - A platform that helps you deploy services with one click.
-
-## 2026-10-30
-
-### All language
-
-* 【2026-10-30】[milind-soni / OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use
-* 【2026-10-30】[CopilotKit / OpenBot](https://github.com/CopilotKit/OpenBot) - Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
-
-### C++
-
-* 【2026-10-30】[hypery11 / flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd) - Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
-* 【2026-10-30】[dji-sdk / Cloud-API-2](https://github.com/dji-sdk/Cloud-API-2) - DJI Cloud API 2 Official Repository — a free PaaS for DJI docks and drones.
-
-### Css
-
-* 【2026-10-30】[lestercorderomurillo / macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) - MacOS Tahoe Liquid Glass Theme for KDE Plasma 6.7/6.8+
-* 【2026-10-30】[OpsiMate / documentation](https://github.com/OpsiMate/documentation) - OpsiMate
