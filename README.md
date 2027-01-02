@@ -8,6 +8,47 @@
 
 2026 年 3 月 22 日至 26 日、3 月 28 日至 11 月 6 日期间的趋势记录根据 [aneasystone/github-trending](https://github.com/aneasystone/github-trending/tree/9f6b51546b910af029105058126bc3cff23f68d8) 和 [bonfy/github-trending](https://github.com/bonfy/github-trending/tree/148f3e3c2aa827fc05c4fab78a9e92e1e95b5320) 的历史榜单补录。
 
+## 2027-01-02
+
+### Python
+
+* 【2027-01-02】[awarexone / Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) - AI-powered bug bounty hunting toolkit that works with or without subscription.
+### Jupyter-notebook
+
+* 【2027-01-02】[zju3dv / GVHMR](https://github.com/zju3dv/GVHMR) - Code for "GVHMR: World-Grounded Human Motion Recovery via Gravity-View Coordinates", Siggraph Asia 2024, TPAMI 2026
+### Typescript
+
+* 【2027-01-02】[paper-design / shaders](https://github.com/paper-design/shaders) - Zero-dependency canvas shaders that can be installed from npm or designed in Paper
+* 【2027-01-02】[Kaos599 / Maglev](https://github.com/Kaos599/Maglev) - Download anything on Android: fastest and free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no account. Alternative to 1DM, Seal, BitTorrent, Flud
+### Javascript
+
+* 【2027-01-02】[dgreenheck / ez-tree](https://github.com/dgreenheck/ez-tree) - Procedural tree generator written with JavaScript and Three.js
+### Rust
+
+* 【2027-01-02】[s1dashu / quiet-md](https://github.com/s1dashu/quiet-md) - Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.
+### Go
+
+* 【2027-01-02】[GetStream / Agents](https://github.com/GetStream/Agents) - Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.
+### C
+
+* 【2027-01-02】[06066060606060 / t2can-universal-unlock](https://github.com/06066060606060/t2can-universal-unlock) - 
+* 【2027-01-02】[valentderah / totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) - Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.
+* 【2027-01-02】[morerokk / MHGURecomp](https://github.com/morerokk/MHGURecomp) - A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.
+* 【2027-01-02】[kamgurgul / mib2q-carplay](https://github.com/kamgurgul/mib2q-carplay) - CarPlay and Android Auto on the Audi Virtual Cockpit for MHI2Q
+### C++
+
+* 【2027-01-02】[saschb2b / The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond](https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond) - Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.
+* 【2027-01-02】[mw00 / MayaEngine](https://github.com/mw00/MayaEngine) - An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.
+### C#
+
+* 【2027-01-02】[Smart-Paocai / VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox) - 一款面向安卓开发的多功能玩机工具箱
+* 【2027-01-02】[testinglol / plumbob-engine](https://github.com/testinglol/plumbob-engine) - Play The Sims 1 natively on Mac, Windows and Linux, with taller houses, neighbor visits, seasons and safer saves.
+### Shell
+
+* 【2027-01-02】[thingino / firmware](https://github.com/thingino/firmware) - Open-source firmware for Ingenic SoC IP cameras
+### Unknown
+
+* 【2027-01-02】[Ramys / Iptv-Brasil-2027](https://github.com/Ramys/Iptv-Brasil-2027) - Canais , Filmes e Séries
 ## 2027-01-01
 
 ### Typescript
@@ -1495,33 +1536,3 @@
 ### Go
 
 * 【2026-11-03】[egoist / kero](https://github.com/egoist/kero) - A cross-platform native terminal app optimized for agents
-
-## 2026-11-02
-
-### All language
-
-* 【2026-11-02】[beenuar / AiSOC](https://github.com/beenuar/AiSOC) - Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.
-* 【2026-11-02】[anomalyco / hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
-* 【2026-11-02】[FlashML-org / FreeToken](https://github.com/FlashML-org/FreeToken) - FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.
-
-### Java
-
-* 【2026-11-02】[appdevforall / CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo) - Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
-
-### Python
-
-* 【2026-11-02】[scenario-labs / skills](https://github.com/scenario-labs/skills) - Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
-* 【2026-11-02】[andreavolpato / spektrafilm](https://github.com/andreavolpato/spektrafilm) - Spectral simulation of analog photography processes
-
-### C++
-
-* 【2026-11-02】[florinp93 / hells-gate-recomp](https://github.com/florinp93/hells-gate-recomp) - Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)
-* 【2026-11-02】[guillaumeblanc / ozz-animation](https://github.com/guillaumeblanc/ozz-animation) - Open source c++ skeletal animation library and toolset
-
-### C#
-
-* 【2026-11-02】[Topkill / tianruoocr](https://github.com/Topkill/tianruoocr) - 天若OCR开源6.0版本，续更开源5.0版，全新版本，全新出发
-
-### Unknown
-
-* 【2026-11-02】[bowlarbear / yeti-2.0](https://github.com/bowlarbear/yeti-2.0) - How to Securely Store Bitcoin
